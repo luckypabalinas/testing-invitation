@@ -5,195 +5,68 @@
 
     <!-- Makes the website fit mobile screens -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
     <title>Test</title>
-
-    <style>
-
-*{
-background-color: #F8F3E8;
-margin: 0;
-padding: 0;
-border-box: none;
-}
-
-.hero-section {
-display: flex;
-align-items: center;
-justify-content: center;
-height: 100vh;
-}
-
-.hero-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  text-align: center;
-  width: 80%;
-}
-
-.hero-container h1 {
-  font-family: "Allura", cursive;
-  font-weight: 400;
-  font-style: normal;
-color: #C6A15B;
- font-size: clamp(65px, 8vw, 90px);
-}
-
-.hero-container h2 {
-  font-family: "Cormorant Garamond", serif;
-  font-optical-sizing: auto;
-  font-weight: 300;
-  font-style: normal;
-  font-size: clamp(30px, 5vw, 50px);
-  margin-bottom: 10px;
-}
-
-p {
-  font-family: 'Poppins', sans-serif;
-  font-weight: 500;
-  font-style: normal;
-font-size: clamp(9px, 3vw, 10px)
-}
-
-.name {
-opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 1s ease, transform 1s ease;
-}
-
-.name.show {
-opacity: 1;
-  transform: translateY(0);
-}
-
-.you {
-opacity: 0;
-  margin-left: -100px;
-  transition: opacity 1s ease, margin-left 1s ease;
-}
-
-.you.show {
-opacity: 1;
-  margin-left: 0;
-}
-
-.countdown {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-
-  margin-top: 40px;
-}
-
-.time {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.time span {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 32px;
-  color: #C6A15B;
-}
-
-.time small {
-  font-family: "Poppins", sans-serif;
-  font-size: 10px;
-  color: #5A5550;
-  text-transform: uppercase;
-}
-
-@media (min-width: 768px) {
-  
-
-*{
-}
-    </style>
 </head>
 
 <body>
-<div class="hero-section">
-<div class="hero-container">
-<h1 class="name">Secret & Secret</h1>
-<h2 class="you">You are invited!</h2>
-<p>After a years together, we've decided to tie the knot and would be dlighted to have you join us as we say I do!</p>
 
-<div class="countdown">
+    <div class="hero-container">
+        <div class="hero-section">
+            <div class="hero-text">
+                <h1 class="wedding-name">Warren & Nikki</h1>
+                <h3 class="wedding-text">Are getting married!</h3>
+                <p class="wedding-info">December 25, 2026</p>
+                <h2 id="countdown">Loading ...</h2>
+            </div>
+        </div>
+    </div>
 
-  <div class="time">
-    <span id="days">00</span>
-    <small>Days</small>
-  </div>
+    <div class="story-container">
+        <h1 class="story-header">Love Story</h1>
+        <div class="story-section">
+            <div class="story-img">
+                <img class="storyImg" src="portrait-couple-photography@studiocabrelli_0004.jpg" alt="couple-img">
+            </div>
+            <div class="story-text">
+                <h2>How we met</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repudiandae repellat sunt earum exercitationem minus ea at quas ducimus placeat magnam facilis fuga eaque unde esse, illum deleniti. Dolor at nesciunt nisi quidem voluptates aliquid sit molestias quos repudiandae fugit. Enim minus, distinctio eaque delectus, exercitationem deleniti fuga eos praesentium alias optio quia provident magnam, deserunt ut. Quaerat nostrum veniam optio molestiae quidem quas pariatur, eveniet similique cumque? Sunt facilis quam odio obcaecati rem repellat, quidem dolorem non eaque mollitia, fugiat eius quasi eligendi odit commodi ad quisquam maiores, ipsa maxime blanditiis expedita animi! Nam consectetur odio beatae temporibus voluptate quod.
+                </p>
+            </div>
+        </div>
+    </div>
 
-  <div class="time">
-    <span id="hours">00</span>
-    <small>Hours</small>
-  </div>
+    <div class="venue-container">
+        <h2>Wedding ceremony</h2>
+        <div class="venue-section">
+            
+            <div class="venue-text">
+                
+                <div class="text-when">
+                    <h4>When</h4>
+                    <p>12:00, December 25th, 2026</p>
+                </div>
+                <div class="text-where">
+                    <h4>Where</h4>
+                    <p>Brgy.central Outpost</p>
+                </div>
 
-  <div class="time">
-    <span id="minutes">00</span>
-    <small>Minutes</small>
-  </div>
+                <a href="https://www.google.com/maps/place/Brgy+Central+Outpost/@14.6467996,121.0425162,18z/data=!4m6!3m5!1s0x3397b71732faf9d3:0xe88d734d717f0c6a!8m2!3d14.6469311!4d121.0424545!16s%2Fg%2F11gh_nw1jr?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+    See map location
+</a>
+            </div>
+            <div class="venue-img">
+                <img src="map.png" alt="">
+            </div>
+        </div>
+    </div>
 
-  <div class="time">
-    <span id="seconds">00</span>
-    <small>Seconds</small>
-  </div>
-
-</div>
-</div>
-</div>
-    
-<script>
-  window.addEventListener("load", () => {
-    document.querySelector(".name").classList.add("show");
-
-    setTimeout(() => {
-      document.querySelector(".you").classList.add("show");
-    }, 500);
-  });
-
-const weddingDate = new Date("December 12, 2026 00:00:00").getTime();
-
-  const countdown = setInterval(() => {
-
-    const now = new Date().getTime();
-    const distance = weddingDate - now;
-
-    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const hours = Math.floor(
-      (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
-    );
-    const minutes = Math.floor(
-      (distance % (1000 * 60 * 60)) / (1000 * 60)
-    );
-    const seconds = Math.floor(
-      (distance % (1000 * 60)) / 1000
-    );
-
-    document.getElementById("days").textContent =
-      String(days).padStart(2, "0");
-
-    document.getElementById("hours").textContent =
-      String(hours).padStart(2, "0");
-
-    document.getElementById("minutes").textContent =
-      String(minutes).padStart(2, "0");
-
-    document.getElementById("seconds").textContent =
-      String(seconds).padStart(2, "0");
-
-    if (distance < 0) {
-      clearInterval(countdown);
-
-      document.querySelector(".countdown").innerHTML =
-        "<p>Today is the day! 💍</p>";
-    }
-
-  }, 1000);
-</script>
+    <script src="index.js"></script>
 </body>
 </html>
+
+
+<!-- https://preview.themeforest.net/item/wedding-jd-coming-soon-html-template/full_screen_preview/28582860 -->

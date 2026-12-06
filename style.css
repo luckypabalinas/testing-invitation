@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.hero-container {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("couple-image.avif");
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 90%;
+}
+
+.hero-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #fff;
+    text-align: center;
+    border: 7px solid white;
+    width: 100%;
+    height: 50%;
+}
+
+.hero-text h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+}
+
+.hero-text h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+}
+
+.hero-text p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.wedding-name {
+    transform: translateX(-150px);
+    opacity: 0;
+    transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
+}
+
+.wedding-name.active {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.wedding-text {
+    transform: translateX(150px);
+    opacity: 0;
+    transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
+}
+
+.wedding-text.active {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.wedding-info {
+    opacity: 0;
+    transition: transform 0.6s ease-in-out, opacity 0.6s
+}
+
+.wedding-info.active {
+    opacity: 1;
+}
+
+#countdown {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    margin-top: 10px;
+}
+
+.story-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+.story-container h1 {
+    margin-top: 50px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    color: #131313;
+    margin-bottom: 20px;
+}
+
+.story-container h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    color: #131313;
+    margin-bottom: 10px;
+}
+
+.story-container p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: #4a4a4a;
+}
+
+.story-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    align-items: center;
+    width: 90%;
+    height: 100%;
+}
+
+.story-text {
+    width: 90%;
+}
+
+.story-header {
+    transform: translateX(-150px);
+    opacity: 0;
+    transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
+}
+
+.story-header.active {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.storyImg {
+   transform: translateX(150px);
+    opacity: 0;
+    transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+}
+
+.storyImg.active {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* venue */
+
+.venue-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+}
+
+.venue-container h1 {
+    margin-top: 50px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    color: #131313;
+}
+
+.venue-container h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    color: #131313;
+    margin-bottom: 10px;
+}
+
+.venue-container p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: #4a4a4a;
+}
+
+.venue-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    align-items: center;
+    width: 90%;
+    height: 100%;
+    
+}
+
+.venue-text {
+    font-family: 'Cormorant Garamond', serif;
+    border: 5px solid #131313;
+    padding: 50px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.text-when h4 {
+    font-size: 1.8rem;
+}
+
+.text-where h4 {
+    font-size: 1.8rem;
+}
+
+.venue-text p {
+    color: #4a4a4a;
+    margin-bottom: 10px;
+}
+
+
+.venue-img img{
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+}
+
+/* Mobile */
+@media (min-width: 768px) {
+    .hero-text h1 {
+        font-size: 5rem;
+    }
+
+    .hero-text h3 {
+        font-size: 1.8rem;
+}
+
+    .hero-section {
+    
+    width: 50%;
+}
+
+.story-section {
+    grid-template-columns: 1fr 1fr;
+}
+
+.venue-section {
+    grid-template-columns: 1fr 1fr;
+}
+
+.venue-container {
+    height: 100vh;
+}
+
+.story-container {
+    height: 100vh;
+    margin-bottom: 0px;
+}
+
+.venue-text {
+    width: 60%;
+    
+}
+
+.story-container h1 {
+    margin-bottom: 0px;
+}
+}
